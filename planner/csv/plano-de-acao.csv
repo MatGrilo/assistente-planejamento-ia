@@ -1,0 +1,21 @@
+Ação,Objetivo,Fase,Tipo,Semana,Prazo,Esforço (h),Prioridade,Status,Critério de pronto,Bloco de rotina
+Fazer o simulado diagnóstico,Passar na PL-300 (Power BI) até 23/01/2027,1. Base,Marco,1,2026-11-07,1.5,Alta,Concluída,Nota registrada por domínio no corpo da página,Sáb - Bloco profundo
+Instalar o Power BI Desktop e baixar a base de prática,Passar na PL-300 (Power BI) até 23/01/2027,1. Base,Tarefa,1,2026-11-07,1,Média,Concluída,Power BI abre a base de vendas sem erro,Qua - Prática no Power BI
+Trilha Learn: preparar dados (Power Query),Passar na PL-300 (Power BI) até 23/01/2027,1. Base,Tarefa,1,2026-11-07,3.5,Alta,Concluída,Trilha marcada como concluída no Microsoft Learn,Seg - Teoria (Learn)
+Limpar 3 bases sujas no Power Query,Passar na PL-300 (Power BI) até 23/01/2027,1. Base,Tarefa,2,2026-11-14,3,Média,Concluída,3 consultas salvas sem etapas com erro,Qua - Prática no Power BI
+Trilha Learn: modelar dados,Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Tarefa,2,2026-11-14,3,Alta,Concluída,Trilha concluída e resumo de 1 página escrito,Seg - Teoria (Learn)
+Montar o modelo estrela da base de vendas,Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Marco,3,2026-11-21,4,Alta,Concluída,1 fato e 4 dimensões relacionadas com cardinalidade correta,Sáb - Bloco profundo
+Agendar a prova,Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Tarefa,3,2026-11-21,0.5,Alta,A fazer,E-mail de confirmação do agendamento salvo,Dom - Check-in semanal
+Estudar DAX básico (CALCULATE e medidas),Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Tarefa,4,2026-11-28,5,Alta,Concluída,5 medidas criadas e explicadas com as próprias palavras,Seg - Teoria (Learn)
+Estudar DAX de inteligência de tempo,Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Tarefa,5,2026-12-05,4,Alta,Em andamento,Medidas de acumulado no ano e comparação com o ano anterior funcionando,Seg - Teoria (Learn)
+Resolver 30 exercícios de DAX,Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Tarefa,6,2026-12-12,4,Média,A fazer,30 exercícios com resposta conferida,Qua - Prática no Power BI
+Marco: modelo com 15 medidas validadas,Passar na PL-300 (Power BI) até 23/01/2027,2. Modelar,Marco,6,2026-12-12,2,Alta,A fazer,15 medidas conferidas contra o total calculado no Excel,Sáb - Bloco profundo
+Trilha Learn: visualizar e analisar dados,Passar na PL-300 (Power BI) até 23/01/2027,3. Visualizar,Tarefa,7,2026-12-19,6,Alta,A fazer,Trilha concluída,Seg - Teoria (Learn)
+Trilha Learn: gerenciar e proteger,Passar na PL-300 (Power BI) até 23/01/2027,4. Gerenciar,Tarefa,8,2026-12-26,3,Média,A fazer,Módulos teóricos da trilha concluídos,Seg - Teoria (Learn)
+Aplicar RLS no modelo de vendas,Passar na PL-300 (Power BI) até 23/01/2027,4. Gerenciar,Tarefa,9,2027-01-02,2,Média,A fazer,Papel por região testado com Exibir como,Qua - Prática no Power BI
+Marco: dashboard de portfólio publicado,Passar na PL-300 (Power BI) até 23/01/2027,3. Visualizar,Marco,10,2027-01-09,6,Alta,A fazer,Relatório publicado no Power BI Service com link de portfólio,Sáb - Bloco profundo
+Simulado completo 1,Passar na PL-300 (Power BI) até 23/01/2027,5. Reta final,Marco,11,2027-01-16,2,Alta,A fazer,Nota registrada por domínio,Sáb - Bloco profundo
+Revisar erros do simulado 1 por domínio,Passar na PL-300 (Power BI) até 23/01/2027,5. Reta final,Tarefa,11,2027-01-16,3,Alta,A fazer,Lista de pontos fracos com 1 exercício para cada,Seg - Teoria (Learn)
+Marco: simulado completo 2 com 80% ou mais,Passar na PL-300 (Power BI) até 23/01/2027,5. Reta final,Marco,12,2027-01-18,2,Alta,A fazer,Nota igual ou acima de 80%,Sáb - Bloco profundo
+Revisão final dos pontos fracos,Passar na PL-300 (Power BI) até 23/01/2027,5. Reta final,Tarefa,12,2027-01-21,3,Alta,A fazer,Flashcards dos pontos fracos revisados 2 vezes,Sex - Revisão rápida
+Marco: fazer a prova PL-300,Passar na PL-300 (Power BI) até 23/01/2027,5. Reta final,Marco,12,2027-01-23,2,Alta,A fazer,Prova realizada,Sáb - Bloco profundo
