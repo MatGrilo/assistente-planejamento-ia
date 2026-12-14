@@ -1,0 +1,6 @@
+Bloco,Objetivo,Dias,Início,Duração (min),Energia,Uso do bloco,Gatilho,Versão mínima,Ativo
+"Seg - Teoria (Learn)","Passar na PL-300 (Power BI) até 23/01/2027",Segunda,19:30,90,Média,"Teoria nova: trilhas do Microsoft Learn e DAX","Depois do jantar, notebook aberto na mesa da sala com a trilha já carregada","Ler 1 unidade da trilha (15 min)",Yes
+"Qua - Prática no Power BI","Passar na PL-300 (Power BI) até 23/01/2027",Quarta,19:30,90,Média,"Exercícios práticos no Power BI Desktop","Depois do jantar, arquivo .pbix do exercício aberto antes de sair do trabalho","Resolver 1 exercício (15 min)",Yes
+"Sex - Revisão rápida","Passar na PL-300 (Power BI) até 23/01/2027",Sexta,07:00,45,Alta,"Revisão leve: flashcards e anotações da semana","Depois do café, antes de abrir o e-mail do trabalho","10 flashcards no celular (10 min)",Yes
+"Sáb - Bloco profundo","Passar na PL-300 (Power BI) até 23/01/2027",Sábado,09:00,180,Alta,"Marcos, projeto de portfólio e simulados","Café da manhã às 8h30 e celular no modo foco às 9h","1 hora no marco da semana",Yes
+"Dom - Check-in semanal","Passar na PL-300 (Power BI) até 23/01/2027",Domingo,18:00,30,Baixa,"Revisar a semana com a habilidade revisar-progresso","Alarme às 18h com o Planner aberto","Registrar horas feitas e 1 ajuste (5 min)",Yes
